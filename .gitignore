@@ -1,0 +1,30 @@
+# Build
+bin/
+obj/
+[Bb]uild/
+[Ll]ogs/
+*.log
+
+# IDEs
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# MonoGame Content (commit .mgcb + raw assets; ignore compiled)
+Content/bin/
+*.mgcache
+*.xnb
+
+# OS cruft
+.DS_Store
+Thumbs.db
+
+# Rider/JetBrains
+*.DotSettings.user
+
+# Misc
+*.orig
